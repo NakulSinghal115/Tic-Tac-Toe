@@ -3,24 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rock Paper Scissors</title>
-    <link rel="stylesheet" href="game.css">
+    <title>Document</title>
+    <link rel="stylesheet" href="script.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
-    <div id = "box">
-    <h1>Rock Paper Scissors</h1>
-    <h1 class="result">Choose a move!</h1>
-    <div id="opponents"><div>👦</div><div>🤖</div> </div>
-    <div id="score"><div id="player-score" >0</div><div id="computer-score" >0</div> </div>
-    <div id="hands">
-        <div id="player-hand" >✊</div>
-        <div id="computer-hand" >✊</div>
+    <!-- <h1>hey</h1>
+    <div>hello</div>
+    <btn>hello</btn> 
+    <p class="text">hello</p>  
+<button onclick="console.log('hello');alert('you are under arrest')" >click me!</button>
+<div  onmousedown="alert('life saving descision')"></div> 
+<button>Change to dark mode </button> -->
+<div id="heading">
+<h1>Tic Tac Toe</h1>
+
+</div>
+<div id="winnerplace"><h1 id="winner"></h1></div>
+<div id="space"></div>
+<div id="main2">
+<div id="main">
+<button class="btns" id="btn0"></button>
+<button class="btns" id="btn1"></button>
+<button class="btns" id="btn2"></button>
+<button class="btns" id="btn3"></button>
+<button class="btns" id="btn4"></button>
+<button class="btns" id="btn5"></button>
+<button class="btns" id="btn6"></button>
+<button class="btns" id="btn7"></button>
+<button class="btns" id="btn8"></button>
+</div>
+</div>
+<div id="reset">
+     <button id="gameReset">
+     Reset the game        
+     </button>
     </div>
-    <div id="choices">
-        <button width="200px"  class="choice" data-choice="rock" id="rock">✊</button>
-        <button width="200px"  class="choice" data-choice="paper" id="paper">✋</button>
-        <button width="200px"  class="choice" data-choice="scissors" id="scissors">✌</button>
-    </div></div>
-    <script src="game.js"></script>
+          
+    <script src = "script.js"></script>  
 </body>
 </html>
