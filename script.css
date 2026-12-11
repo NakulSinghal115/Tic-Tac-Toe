@@ -1,0 +1,130 @@
+/*
+div{
+  height: 100px;
+  width: 100px;
+  color: white;
+  background-image: url(https://t3.ftcdn.net/jpg/03/75/64/90/360_F_375649091_NRqg18tb5yFP4kQS0ZbseoeAkvr5vz29.jpg);
+  transition-property: all;
+  transition-duration:3s ;
+  transition-timing-function: cubic-bezier(0.29, 1.01, 1, -0.68);
+  transition-delay:1s ;
+  position: absolute;
+  top: 50px;
+  bottom: 50px;
+  right: 50px;
+  left: 50px;
+  border-radius: 50%;
+  animation-name: animate;
+  animation-duration: 0.5s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+@keyframes animate {
+  from{top:50px}
+  to{top:200px}
+}
+  div:hover{
+   color:white;
+   background-color: purple;
+   transform: rotate(360deg)
+  }
+  div{
+    height: 100px;
+    width: 100px;
+    border-color: skyblue;
+    border-width: 8px;
+    border-top-color: white;
+    border-radius: 50%;
+    border-style: solid;
+    animation : hell 2s linear 0.5s infinite normal;
+    }
+    @keyframes hell {
+      from{
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(360deg)
+      }
+    }*/
+    /* Public */
+*{
+  padding: 0;
+  margin: 0;
+}   
+body{
+  background-color: lightseagreen;
+}
+/*heading*/
+
+#heading{
+  background-color: dodgerblue;
+  color: white;
+  text-align: center;
+}    
+
+  /* Main */
+
+#space{
+  height: 50px;
+  background-color: transparent;
+}
+#main2{
+  display: flex;
+  justify-content: center;
+}
+#main{
+  display: flex;
+  flex-wrap: wrap;         /* Allow wrapping into 3 rows */
+  justify-content: center; /* Center the entire grid */
+  gap: 4px;                /* Small spacing between buttons */
+  height: 608px;           /* 3 rows of 200px buttons + gaps */
+  width: 608px;  
+}
+.btns{
+  height: 200px;
+  width:200px;
+  border: 2px solid black;
+  border-radius: 1rem;
+  background-color: #ffffc7;
+  color: #b0413e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 5rem; /* Large and consistent size */
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  flex-wrap: wrap;
+}
+
+.btns:hover{
+  background-color: #e2e7e6;
+}
+
+/* Footer section */
+
+#reset{
+  background-color: transparent;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+#gameReset{
+  background-color: black;
+  color: white;
+  height: 25px;
+  width: 125px;
+  border-radius: 2px;
+}
+#gameReset:active{
+  background-color: white;
+  color: black;
+}
+
+#winnerplace{
+  background-color: lightseagreen;
+  color: white;
+  text-align: center;
+}
+
