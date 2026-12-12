@@ -387,3 +387,4 @@ btns.forEach((box) =>{
     }
     else {box.disabled = false};
 } )
+alert("This webpage work only in horizontal view")
