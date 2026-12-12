@@ -321,7 +321,7 @@ btn.addEventListener("click",() => {
             btn.innerText = "change to dark mode"
             
             })*/
-alert("This webpage is work only on horizontal view ")
+alert("this website works only in horizontal view");
  let btns = document.querySelectorAll(".btns");
  let reset = document.querySelector("#gameReset");
  let xwins = 0 ;
@@ -388,4 +388,3 @@ btns.forEach((box) =>{
     }
     else {box.disabled = false};
 } )
-alert("This webpage work only in horizontal view")
